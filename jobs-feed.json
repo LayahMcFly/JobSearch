@@ -1,7 +1,7 @@
 {
  "app": "job-search-tracker",
  "feedFormat": 1,
- "generatedAt": "2026-12-19T19:08:17.748Z",
+ "generatedAt": "2026-12-19T23:54:21.858Z",
  "sources": [
   {
    "name": "Remotive: all categories",
@@ -16,7 +16,7 @@
    "status": "ok",
    "count": 100,
    "fetched": 100,
-   "ms": 1180
+   "ms": 852
   },
   {
    "name": "RSS: We Work Remotely: Customer Support",
@@ -24,7 +24,7 @@
    "status": "ok",
    "count": 147,
    "fetched": 151,
-   "ms": 201
+   "ms": 573
   },
   {
    "name": "RSS: We Work Remotely: All Jobs",
@@ -32,7 +32,7 @@
    "status": "ok",
    "count": 78,
    "fetched": 100,
-   "ms": 62
+   "ms": 41
   },
   {
    "name": "RSS: We Work Remotely: Sales and Marketing",
@@ -40,15 +40,15 @@
    "status": "ok",
    "count": 200,
    "fetched": 471,
-   "ms": 170
+   "ms": 155
   },
   {
    "name": "RSS: We Work Remotely: All Other",
    "type": "rss",
    "status": "ok",
    "count": 200,
-   "fetched": 407,
-   "ms": 144
+   "fetched": 408,
+   "ms": 117
   },
   {
    "name": "RSS: We Work Remotely: Programming",
@@ -56,7 +56,7 @@
    "status": "ok",
    "count": 25,
    "fetched": 25,
-   "ms": 28
+   "ms": 24
   },
   {
    "name": "RSS: We Work Remotely: Design",
@@ -64,7 +64,7 @@
    "status": "ok",
    "count": 38,
    "fetched": 40,
-   "ms": 524
+   "ms": 49
   }
  ],
  "jobs": [
@@ -1582,6 +1582,21 @@
    "description": "Headquarters: AUS-Remote\n\nSite Contracts Specialist I/ II - Sponsor dedicated\nSyneos Health® is a leading fully-integrated life sciences services organization built to accelerate customer success. We partner with innovators at every point across the drug development and commercialization continuum, helping them navigate complexity, anticipate change and accelerate progress.\n\nOur Clinical Solutions team members act with a drug development mindset, applying their years of experience and deep expertise to truly understand customer needs and represent those in the solutions we shape.\n\nWhether you join us in a Functional Service Provider partnership or a Full-Service environment, you’ll collaborate with passionate problem solvers, innovating as a team to help our customers achieve their goals. We are agile and driven to deliver – for one another, our customers, and, most importantly, for those in need.\n\nDiscover what your 25,000 future colleagues already know:\n\nWhy Syneos Health\n• We are passionate about developing our people, through career development and progression; supportive and engaged line management; technical and therapeutic area training; peer recognition and total rewards program.\n• We are committed to building an inclusive culture – where you can authentically be yourself. Central to this is our purpose – Driven to Deliver – which captures the passion of our colleagues to show up each day and shape solutions that have the ability to dramatically impact someone’s life.\n• We are continuously building the company we all want to work for and our customers want to work with. Why? Because we know that when we bring together smart colleagues from across the world, we can shape the future of healthcare, driving impact for customers and defining the pace of patient progress.\n\nJob Responsibilities\n\n• Administers all contract management processes, including coordination with relevant protocol, informed consent, institution, investigator, vendor, consultant, and customer agreement documents at a project level.\n• May lead (with supervision) multi-country projects including negotiating and preparing contracts, budgets, and related documents for participation in industry-sponsored clinical trials.\n• Provides support to SSUL to agree on country template contract and budget. Produces site-specific contracts from country template. Provide support in submissions for proposed contract and budget for site.\n• Provides support in negotiating budget and contract with site via Site Contracts Service Centre and SSUL with Sponsor until resolution of issues.\n• Performs quality control and arranges execution of CTAs as well as archival of documents into repositories and capture of metadata.\n• Reviews contracts for completeness and accuracy, and ensures that corrections are appropriately made and documented.\n• Provides supports to business development and represents site contracts/Site Start-Up (SSU) at internal or customer meetings.\n• Work with Contract Managers and team members with the active project management of ongoing contract issues; performs follow-up on all outstanding contract issues.\n• Supports in generating amended contract and/or budget documents as necessary, preparing contract management documentation for projects, and streamlining the contract/proposal or internal processes; and initiates and introduces creative ideas and solutions.\n• Works within the forecasted country/site contracting timelines, ensures they are complied with and tracks milestone progress in agreed upon SSU tracking system in real time.\n• Collaborates with internal and external legal, finance, and clinical operations departments, including communicating and explaining legal and budgetary issues.\n• Facilitates the execution of contracts by company signatories.\n• Maintains contract templates and site specific files and databases.\n• Trains and mentors less experienced staff members on departmental Standard Operating Procedures (SOPs) and ensures quality of team work products. Maintains and updates training material for site contract team.\n• Acts asa communication liaison between site contracts staff and internal and external customers. Provides functional guidance and keeps internal and external teams aware of all contract statuses or pending issues. Prepares correspondence as necessary.\n• Monitors basic financial aspects of the project and the number of hours/tasks available per contract; escalates discrepancies in a timely fashion.\n• Reviews and complies with Standard Operating Procedures (SOPs) and Work Instructions (WIs) in a timely manner, keeps training records updated accordingly and ensures timesheet compliance.\n\nQualifications\n• BA/BS degree in Business Administration, Public Administration, Public Health, related field, or equivalent combination of education and experience. Advanced degree preferred.\n• High level of contracts management experience.\n• Experience in a contract research organization or pharmaceutical industry essential.\n•\n\n[Cut at 5000 characters. Open the job link for the full posting.]",
    "descriptionIsSnippet": false,
    "firstSeenAt": "2026-12-19T19:08:17.748Z"
+  },
+  {
+   "id": "rss:we-work-remotely-all-jobs:https://weworkremotely.com/remote-jobs/code4ai-python-coding-ai-trainer",
+   "title": "Python Coding AI Trainer",
+   "company": "Code4AI",
+   "link": "https://weworkremotely.com/remote-jobs/code4ai-python-coding-ai-trainer?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+   "source": "We Work Remotely",
+   "sourceName": "RSS: We Work Remotely: All Jobs",
+   "location": "Anywhere in the World",
+   "remoteType": "Remote",
+   "payRange": "$55 – $125/hr",
+   "datePosted": "2026-12-19",
+   "description": "Headquarters: AZ\n\nURL: https://codeforai.tech/\n\nAt Code4AI , you will directly train frontier AI models to reason, debug, and write production-grade Python like a senior engineer. This is a 100% remote, flexible contract role (part-time or full-time) open exclusively to candidates residing in Canada, the USA, the UK, and Australia , paying $55 – $125/hr USD based on project complexity and performance, with reliable weekly payouts via PayPal .\n\nWhat You’ll Do\n\n• Design Tough Python Prompts: Create complex programming challenges across algorithms, data structures, backend logic, and APIs to test model boundaries.\n\n• Evaluate & Benchmark AI Code: Compare AI-generated Python solutions side-by-side on correctness, efficiency, security, and PEP 8 best practices.\n\n• Debug & Refactor Outputs: Spot subtle bugs or edge cases in model responses and write clean reference implementations with clear, step-by-step reasoning.\n\nWhat We’re Looking For\n\n• Location & Payout Eligibility: Based in Canada, the United States, the United Kingdom, or Australia with an active PayPal account.\n\n• Strong Python Fluency: Solid hands-on experience writing, testing, and debugging Python (bonus points for FastAPI, Django, Pandas, NumPy, PyTorch, or SQL).\n\n• Sharp Analytical Eye: Ability to catch edge cases and explain technical trade-offs in clear, concise English.\n\nWhy Join Code4AI?\n\n• Total Schedule Freedom: Work whenever you want.\n\n• Weekly PayPal Payouts: Earn top-tier USD rates ($55–$125/hr) paid out every week.\n\n• Fast, Skills-First Hiring: Skip resume screens and multi-round interviews—pass our brief starter assessment and Python coding qualification to start earning right away.\n\nTo apply: https://weworkremotely.com/remote-jobs/code4ai-python-coding-ai-trainer?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+   "descriptionIsSnippet": false,
+   "firstSeenAt": "2026-12-19T23:54:21.858Z"
   },
   {
    "id": "rss:we-work-remotely-all-jobs:https://weworkremotely.com/remote-jobs/grouse-software-labs-inc-part-time-growth-marketing-manager-4",
@@ -9279,21 +9294,6 @@
    "firstSeenAt": "2026-12-05T07:55:27.127Z"
   },
   {
-   "id": "rss:we-work-remotely-all-other:https://weworkremotely.com/remote-jobs/coinbase-prime-operations-assistant",
-   "title": "Prime Operations Assistant",
-   "company": "Coinbase",
-   "link": "https://weworkremotely.com/remote-jobs/coinbase-prime-operations-assistant?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-   "source": "We Work Remotely",
-   "sourceName": "RSS: We Work Remotely: All Other",
-   "location": "Anywhere in the World",
-   "remoteType": "Remote",
-   "payRange": "",
-   "datePosted": "2026-12-04",
-   "description": "Headquarters: Remote - Argentina\n\nReady to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions.\n\nAs a Prime Operations Assistant on the Custody Product Ops team within Institutional , you'll support the operational workflows that keep Coinbase's token management platform running for Prime customers. This team manages the full billing lifecycle, contract operations, customer onboarding, and token distributions for crypto-native teams, protocol foundations, and institutional clients. You'll execute established processes across revenue, contract, customer, and token operations, maintaining the accuracy and reliability that Prime customers depend on.\n\nWhat you'll do:\n\n• Reconcile billing and subscription records, investigate discrepancies, and coordinate collections follow-up to maintain accurate revenue operations across the Prime customer base.\n\n• Manage MSA intake and agreement workflows through Ironclad, track signatures and renewals, and maintain complete contract records for all active accounts.\n\n• Coordinate TLS and Vesting Platform onboarding for new customers, triage Pylon inboxes, and deliver timely communications throughout the customer lifecycle.\n\n• Prepare token distributions, support grant setup and M2M migrations, and execute controlled lockup coverage in accordance with documented approval requirements.\n\n• Maintain SOPs, reporting methodology, and canonical operational datasets, flagging opportunities for automation and escalating policy questions to designated owners.\n\nRequired Skills and Experience:\n\n• 1+ years of experience in operations, financial operations, contract administration, or customer operations within financial services, fintech, or digital assets.\n\n• Demonstrated ability to manage multiple concurrent workflows with consistent accuracy, including billing reconciliation, subscription tracking, and record maintenance.\n\n• Hands-on experience with operational tooling such as Ironclad, Pylon, CRM platforms, or subscription billing systems.\n\n• Familiarity with KPI tracking, data hygiene practices, and documented controls sufficient to maintain reporting across revenue and customer metrics.\n\n• Utilizes generative AI responsibly, maintaining human oversight to deliver business-ready outputs and drive measurable improvements in workflow efficiency, cost, and quality.\n\nP78608\n\n#LI-Remote\n\n• Application Limit: Candidates may submit a maximum of 3 applications within a 6-month period.\n\n• Equal Opportunity Employer: Coinbase is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, protected veteran status, or genetic information. Applicants with criminal histories will be considered consistent with applicable federal, state, and local laws.\n\n• US Applicants: View Employee Rights , Know Your Rights , and E-Verify Notice of Participation.\n\n• Accommodations: If you are an individual with a disability who needs a reasonable accommodation, email us your request and contact info at accommodations[at]coinbase.com. Need screen reading technology? Click here to download a free compatible screen reader and view the tutorial .\n\n• Data Privacy & Arbitration: By submitting your application, you agree to our Candidate Privacy Notice . US applicants: By submitting your application, you agree to Arbitration of Disputes .\n\nTo apply: https://weworkremotely.com/remote-jobs/coinbase-prime-operations-assistant?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-   "descriptionIsSnippet": false,
-   "firstSeenAt": "2026-12-19T19:08:17.748Z"
-  },
-  {
    "id": "rss:we-work-remotely-design:https://weworkremotely.com/remote-jobs/mercury-senior-product-designer-cards-credit",
    "title": "Senior Product Designer - Cards & Credit",
    "company": "Mercury",
@@ -10627,21 +10627,6 @@
    "description": "Headquarters: Remote, US, Texas\n\nCelonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into operational clarity. World's leading companies trust Celonis and its global ecosystem of partners to make their AI agents, people, systems, and processes work together, achieving transformational outcomes. We believe there's a massive opportunity to unlock global productivity and sustainability by giving AI the context to understand how every business process really works. Join our mission to make processes work for people, companies, and the planet.\n\nThe Role:\n\nThe Client Value Partner (CVP) role is a key addition to our broader Value Engineering team and will play a crucial role in Celonis’ growth strategy. As a CVP, you will spearhead our mission of AI-driven business transformations with our most strategic customers. You will lead extensive teams of Celonis experts to ensure the success and satisfaction of some of our top customer base on their journey to realizing value with Celonis.\n\nThe CVP is the accountable lead for customer success, acting as the trusted advisor for a strategic customer. This involves engaging with C-Level Executives to collaboratively define the long-term vision for utilizing Celonis to transform their business while mobilizing the necessary Celonis resources. In collaboration with our cross-functional Celonis teams, you will drive measurable business impact across various processes and industries and accelerate the adoption of our platform. The CVP will also champion transformational initiatives across Celonis and customer accounts, fostering innovation and strategic change to maximize value and drive business transformation.\n\nWe seek experienced professionals with a proven track record in managing executive relationships, driving profitable growth, and blending industry expertise with strong analytical and consulting skills. Join us at the forefront of one of the fastest-growing tech companies worldwide and help guide our customers to become the next Lighthouse Celonis customers.\n\nThe work you’ll do:\n\nAccountable Program Lead & Engagement Manager\n\n• Develop and maintain strong relationships with key stakeholders, including C-level internal / external executives, embedding Celonis into their strategic objectives.\n\n• Ensure engagements are properly staffed leveraging resources from global cross-functional Celonis teams, such as Servicing, Product & Engineering\n\n• Mentor customer on organization design and maturation of Centers of Excellence to focus on increasing adoption of our platform.\n\n• Mentor and coach team members, providing guidance and support for their success, and offer feedback to managers on team performance.\n\nDriving Customer Value\n\n• Responsible for the end-to-end customer value journey\n\n• Influence key customer stakeholders through executive communication, product knowledge, and industry/domain expertise.\n\n• Work with senior stakeholders to establish the Celonis program roadmap and detailed value plans.\n\n• Resolve customer escalations orchestrating internal teams efficiently and effectively in a timely manner\n\n• Internalize the customer's strategy and targets and drive Celonis delivery alignment to that strategy, ensuring that we support the customer in solving business-critical problems\n\n• Drive value realization and adoption within accounts, ensuring high-quality, on-time project completion, client satisfaction, and meeting usage and adoption targets.\n\nCommunity Builder and Customer Advocacy\n\n• Organize and lead customer advisory boards to address industry-specific challenges and innovations, establishing a structured feedback loop to continuously gather insights and improve products and services.\n\n• Act as the voice of the customer within the company, ensuring alignment of product development and service offerings with industry needs and customer feedback, while collaborating with the customer advocacy team on advocacy strategies.\n\n• Drive customer presence and sponsorship at key Celonis and industry events, serving as a Celonis leader at conferences, webinars, and through published thought leadership.\n\n• Collaborate on innovation or new asset development in specific domains, and contribute to playbooks, resources, and tools for the value engineering team to enhance their effectiveness.\n\nThe Qualifications you need:\n\n• Minimum 15 years of relevant customer success, strategy consulting, or related experience in Industry required; MBA strongly preferred.\n\n• Strong experience in driving measurable results and outcomes through end-to-end large scale transformation programs.\n\n• Experience with AI-based transformation is a strong plus.\n\n• Deep exposure to and experience with successful change management practices.\n\n• Ability to navigate large glob\n\n[Cut at 5000 characters. Open the job link for the full posting.]",
    "descriptionIsSnippet": false,
    "firstSeenAt": "2026-11-23T12:56:38.122Z"
-  },
-  {
-   "id": "rss:we-work-remotely-all-jobs:https://weworkremotely.com/remote-jobs/omni-interactions-us-only-remote-customer-service-16-hour-weekly-pay-select-your-schedule",
-   "title": "US ONLY! REMOTE- Customer Service! $16+/hour - Weekly Pay- Select Your Schedule",
-   "company": "Omni Interactions",
-   "link": "https://weworkremotely.com/remote-jobs/omni-interactions-us-only-remote-customer-service-16-hour-weekly-pay-select-your-schedule?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-   "source": "We Work Remotely",
-   "sourceName": "RSS: We Work Remotely: All Jobs",
-   "location": "Anywhere in the World",
-   "remoteType": "Remote",
-   "payRange": "$170 to $680",
-   "datePosted": "2026-11-23",
-   "description": "Headquarters: Texas\n\nURL: https://us-3.fountain.com/omni/apply/us-remote-work-from-home-customer-service-rep-in-a-contractor-role-omni?utm_source=WWR\n\nNew self-led certification class and want to invite you to check out the details & sign up if you can commit/are interested. We listened to feedback and added a later check-in time, so if you've wanted to partner with Omni but your day job has prevented you from joining a live certification class, NOW is your chance!! There is no live facilitator led class with this opportunity - only a few check-ins and tech days - you'll complete your modules at your own pace.\n\nThis is your chance to help customers with tasks like:\n\n• Login assistance\n\n• File retrieval\n\n• Password problem resolution\n\nWith flexible hours, you can earn an average of $170 to $680 weekly, depending on the number of hours you service. During surge periods, you have the opportunity to earn even more!\n\nA Gig Brand Ambassador shared their experience: ' Last year, I made my entire month's rent on Tax Day alone! '\"\n\nTo apply: https://weworkremotely.com/remote-jobs/omni-interactions-us-only-remote-customer-service-16-hour-weekly-pay-select-your-schedule?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-   "descriptionIsSnippet": false,
-   "firstSeenAt": "2026-12-11T23:38:20.706Z"
   },
   {
    "id": "rss:we-work-remotely-design:https://weworkremotely.com/remote-jobs/lightbox-animation-sets-props-concept-artist-internship",
