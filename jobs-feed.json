@@ -1,7 +1,7 @@
 {
  "app": "job-search-tracker",
  "feedFormat": 1,
- "generatedAt": "2026-12-19T23:54:21.858Z",
+ "generatedAt": "2026-12-20T05:10:40.727Z",
  "sources": [
   {
    "name": "Remotive: all categories",
@@ -16,7 +16,7 @@
    "status": "ok",
    "count": 100,
    "fetched": 100,
-   "ms": 852
+   "ms": 1353
   },
   {
    "name": "RSS: We Work Remotely: Customer Support",
@@ -24,15 +24,15 @@
    "status": "ok",
    "count": 147,
    "fetched": 151,
-   "ms": 573
+   "ms": 115
   },
   {
    "name": "RSS: We Work Remotely: All Jobs",
    "type": "rss",
    "status": "ok",
-   "count": 78,
+   "count": 76,
    "fetched": 100,
-   "ms": 41
+   "ms": 44
   },
   {
    "name": "RSS: We Work Remotely: Sales and Marketing",
@@ -40,7 +40,7 @@
    "status": "ok",
    "count": 200,
    "fetched": 471,
-   "ms": 155
+   "ms": 170
   },
   {
    "name": "RSS: We Work Remotely: All Other",
@@ -48,7 +48,7 @@
    "status": "ok",
    "count": 200,
    "fetched": 408,
-   "ms": 117
+   "ms": 128
   },
   {
    "name": "RSS: We Work Remotely: Programming",
@@ -56,7 +56,7 @@
    "status": "ok",
    "count": 25,
    "fetched": 25,
-   "ms": 24
+   "ms": 22
   },
   {
    "name": "RSS: We Work Remotely: Design",
@@ -64,7 +64,7 @@
    "status": "ok",
    "count": 38,
    "fetched": 40,
-   "ms": 49
+   "ms": 312
   }
  ],
  "jobs": [
@@ -1612,6 +1612,21 @@
    "description": "Headquarters: Vancouver, Canada\n\nURL: https://www.smsreminder.app\n\nAbout The Role\n\nWe build simple scheduling and appointment reminder tools that help small businesses run their business smoothly and keep their schedules optimized. We’re hiring a part-time, as-needed Growth & Marketing Manager to own projects across digital marketing activities, reporting, lightweight product coordination, and customer support. You’ll be our Swiss-army teammate—comfortable switching between running growth experiments, shipping a landing page tweak, and answering a tricky support thread.\n\nEngagement : Part-time, hourly, work-as-needed. Flexible hours. Remote.\n\nAbout You\n\nYou’re a self-starter that requires little direction and are happy to take some general instructions and take it from there. You love to deliver results and aren’t interested in wasting your time making power point presentations or attending lots of meetings talking about what you should do. You just want to get it done.\n\nYou might be early in your career looking for more experience and responsibilities or you’ve got plenty of experience, but you want to dial it back a bit and work part time on your own hours. Either way, you care about doing good work and you’re able to deliver results.\n\nResponsibilities\n\nGrowth Activities\n\n• Ideate and test growth ideas to learn what works and what doesn’t. Iterate and try again.\n\n• Ideate and research distribution and marketing channels that overlap with our target market. Launch initiatives to test if these work. Scale the winners\n\n• Build reports and tooling that tracks the success and growth of the business.\n\n• Run A/B tests & experiments to optimize conversion rates\n\nManage Marketing Activities & Assets\n\n• Own responsibility for the marketing website including being accountable for generating traffic, and growth.\n\n• Maintain & improve our app marketplace listings (Google Workspace, Chrome, etc) including updating copy, images.\n\n• Review and improve email activities including onboarding emails, and transactional emails.\n\n• Experiment with paid advertising channels to find traffic with a positive ROI.\n\nManage help & support systems\n\n• Organize and write help articles and quick-start guides.\n\n• Handle customer support escalations from our AI support agent and tune & optimize the AI agent so it can handle more queries & divert inquiries from human agents.\n\nWhat You’ll bring\n\n• 3–5+ years in a growth or marketing role, ideally at a SaaS or software product.\n\n• Excellent English written and verbal skills is a must. Fluency is required.\n\n• Strong copywriting and storytelling skills (website, landing pages, emails) and user empathy.\n\n• Hands-on experience with online collaboration tools (Slack, Notion, Google Docs, etc)\n\n• Comfortable with analytics & data tools (GA4, Amplitude, Big Query, spreadsheets, etc)\n\n• Direct experience or understanding of marketing and growth concepts and tactics (eg: advertising tools, SEO/AEO, Marketplaces, etc)\n\n• Technically savvy and can work with different web tools and software products.\n\n• Experience using AI to get leverage out of your work.\n\n• Organized, self-directed, and happy to switch contexts in a small, fast-moving team. You can manage your own time well and get things done.\n\nWhat You’ll Get\n\n• Type : Part-time contractor (hourly), as-needed; start with a small weekly cadence and flex up/down by project. Roughly 10-15 hours/week on average with a minimum retainer.\n\n• Location : Remote (North America time zones only).\n\n• Compensation : Up to $40/hour USD; commensurate with experience + profit sharing\n\n• Flexibility : Manage your own schedule and work when it best suits you.\n\n• Autonomy : You’ll get to own the work you do, focusing on results.\n\n• Opportunity : As the business grows more there’ll be opportunities to take on more responsibility and grow into a full-time role.\n\nTo apply: https://weworkremotely.com/remote-jobs/grouse-software-labs-inc-part-time-growth-marketing-manager-4?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
    "descriptionIsSnippet": false,
    "firstSeenAt": "2026-12-19T05:20:52.001Z"
+  },
+  {
+   "id": "rss:we-work-remotely-all-jobs:https://weworkremotely.com/remote-jobs/naztec-staffing-payroll-administrator",
+   "title": "Payroll Administrator",
+   "company": "Naztec Staffing",
+   "link": "https://weworkremotely.com/remote-jobs/naztec-staffing-payroll-administrator?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+   "source": "We Work Remotely",
+   "sourceName": "RSS: We Work Remotely: All Jobs",
+   "location": "USA Only",
+   "remoteType": "Remote",
+   "payRange": "",
+   "datePosted": "2026-12-19",
+   "description": "Headquarters: Fort Lauderdale, Florida\n\nJob Description\nJob Description This is a remote position.\nNaztec Staffing is seeking a detail-oriented and organized Payroll Administrator for a remote placement with one of our clients. The successful candidate will support payroll operations by maintaining accurate employee records, processing payroll information, reviewing timesheets, and ensuring that payroll documentation is properly organized and updated.\n\nThis position is ideal for someone with strong numerical, administrative, and organizational skills who can handle confidential employee information responsibly. The ideal candidate should be comfortable working with spreadsheets, payroll systems, and digital records while maintaining accuracy and meeting payroll deadlines.\n\nKey Responsibilities\n\nAssist with the preparation and processing of employee payroll information.\n\nReview timesheets, attendance records, overtime submissions, and employee work hours.\n\nVerify payroll data to ensure accuracy and resolve discrepancies.\n\nMaintain and update employee payroll records and documentation.\n\n• Assist with tracking employee deductions, bonuses, reimbursements, and adjustments.\n\n• Process new employee payroll information and update changes to existing records.\n\n• Respond to routine payroll-related inquiries from employees and internal departments.\n\n• Prepare payroll reports, summaries, and supporting documentation.\n\n• Maintain confidentiality of employee compensation and personal information.\n\n• Assist with payroll reconciliations and administrative reporting.\n\n• Follow established payroll procedures and applicable company policies.\n\n• Coordinate with HR and accounting teams to ensure timely payroll processing.\n\nRequirements\n• High school diploma or equivalent required; additional education in accounting, finance, or business administration is an advantage.\n\n• Previous payroll, bookkeeping, accounting, or administrative experience is preferred.\n\n• Basic understanding of payroll procedures, employee compensation, and record keeping.\n\n• Familiarity with Microsoft Excel, Google Sheets, or similar spreadsheet applications.\n\n• Strong numerical, analytical, and organizational skills.\n\n• Excellent attention to detail and accuracy.\n\n• Good written and verbal communication skills.\n\n• Ability to handle confidential information professionally.\n\n• Ability to work independently and meet established deadlines.\n\nBenefits\n• Competitive hourly compensation.\n\n• Remote work opportunity.\n\n• Full-time employment schedule.\n\n• Structured onboarding and role-specific training.\n\n• Opportunities to develop payroll and administrative skills.\n\n• Professional support and guidance throughout the placement process.\n\n• Opportunities for career development and advancement.\n\nCompany Description Naztec International Group LLC is a 22-year-old Business with a presence in IT Consulting, Manufacturing and General Staffing business located in West Palm Beach, Florida.\n\nCompany Description\nNaztec International Group LLC is a 22-year-old Business with a presence in IT Consulting, Manufacturing and General Staffing business located in West Palm Beach, Florida.\n\nTo apply: https://weworkremotely.com/remote-jobs/naztec-staffing-payroll-administrator?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+   "descriptionIsSnippet": false,
+   "firstSeenAt": "2026-12-20T05:10:40.727Z"
   },
   {
    "id": "rss:we-work-remotely-all-jobs:https://weworkremotely.com/remote-jobs/the-nielsen-company-it-support-specialist-ii",
@@ -5649,21 +5664,6 @@
    "firstSeenAt": "2026-12-10T09:44:04.257Z"
   },
   {
-   "id": "rss:we-work-remotely-all-jobs:https://weworkremotely.com/remote-jobs/the-judge-group-seasonal-tax-reviewer-signer",
-   "title": "Seasonal Tax Reviewer/Signer",
-   "company": "The Judge Group",
-   "link": "https://weworkremotely.com/remote-jobs/the-judge-group-seasonal-tax-reviewer-signer?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-   "source": "We Work Remotely",
-   "sourceName": "RSS: We Work Remotely: All Jobs",
-   "location": "Canada Only",
-   "remoteType": "Remote",
-   "payRange": "$70-$100",
-   "datePosted": "2026-12-09",
-   "description": "Headquarters:\n\nJob Description\nJob Description Tax Reviewer / Tax Signer (Canadian & U.S. Cross-Border Tax)\n\nRemote | Seasonal Contract | Canada-Based\nContract Duration: January through May (Tax Season)\nCompensation: CAD $70-$100+/hour (flexible based on experience)\nEngagement Type: T4, Incorporated Consultant (C-Corp equivalent), or other eligible arrangements\n\nAbout the Opportunity\n\nWe are seeking experienced Tax Reviewers / Tax Signers to support a high-volume Cross-Border and Global Mobility Tax Practice during the upcoming tax season. This is a fully remote, seasonal opportunity focused on the review and signing of Canadian and U.S. personal income tax returns for expatriates, globally mobile employees, and cross-border taxpayers.\nThis role is ideal for senior tax professionals who have served as a final reviewer or signer on personal tax engagements and possess deep expertise in Canadian and/or U.S. individual tax compliance.\nImportant: This opportunity is focused exclusively on personal income tax returns . Professionals whose experience is primarily in corporate tax (T2), indirect tax, sales tax, GST/HST, or corporate compliance will not be a fit for this role.\nExpected Availability:\nDuring peak tax season (March and April), candidates should expect to work approximately 50-60 hours per week .\n\nKey Responsibilities\n\n• Review and sign Canadian and/or U.S. individual income tax returns for accuracy, completeness, and compliance.\n\n• Provide technical guidance, mentorship, and feedback to tax preparers.\n\n• Review complex cross-border tax matters involving expatriates and globally mobile employees.\n\n• Analyze residency and tax residency issues, foreign tax credits, treaty applications, and related compliance considerations.\n\n• Review supporting calculations, tax equalization worksheets, and documentation for filing readiness.\n\n• Conduct technical research and assist in resolving complex tax questions.\n\n• Ensure adherence to Canadian and U.S. tax regulations and filing requirements.\n\nRequired Qualifications\n\n• 5+ years of experience reviewing individual income tax returns .\n\n• Previous experience functioning as a Tax Reviewer, Tax Signer, Senior Reviewer, Tax Manager, or equivalent .\n\n• Strong expertise in Canadian and/or U.S. personal income tax compliance.\n\n• Hands-on knowledge of:\n\n•\n• T1 Returns\n\n• Form 1040\n\n• Form 1040NR\n\n• T1135\n\n• T1163\n\n• Foreign Tax Credits\n\n• Residency and Tax Residency Rules\n\n• Cross-Border Taxation\n\n• Global Mobility / Expatriate Tax\n\nPreferred Qualifications\n\n• Experience with a Big 4 firm (PwC, Deloitte, EY, or KPMG).\n\n• Background supporting Global Mobility or Cross-Border Tax practices.\n\n• CPA designation preferred but not required.\n\n• Experience reviewing tax equalization calculations.\n\n• Familiarity with TaxPrep, CCH Axcess, or similar tax preparation software.\n\nIdeal Candidate Background\nWe are particularly interested in professionals with experience in:\n\n• Global Mobility Tax\n\n• Cross-Border Tax\n\n• Expatriate Tax\n\n• Tax Review and Sign-Off Authority\n\n• International Employee Taxation\n\n• Foreign Tax Credit Planning\n\n• Tax Equalization Programs\n\n• Canadian/U.S. Individual Tax Compliance\n\nKeywords\nGlobal Mobility • Cross-Border Tax • Expatriate Tax • Tax Reviewer • Tax Signer • T1 • 1040 • 1040NR • T1135 • T1163 • Foreign Tax Credit • Tax Equalization • Canadian Tax • U.S. Tax • Personal Income Tax\n\nIf you are an experienced tax professional with a strong background in Canadian and/or U.S. personal income tax review and sign-off responsibilities, we'd love to hear from you for this upcoming tax season opportunity.\n\nBenefits Information\nFull-Time candidates hired for this position are eligible to receive the following benefits:\n\n• Medical\n\n• Dental\n\n• Vision\n\n• Paid Time Off\n\n• Retirement\n\nHealth and retirement benefits are not available for part-time candidates for this position at this time. All hired candidates will receive paid time off in accordance with applicable law and company policy.\n\nTo apply: https://weworkremotely.com/remote-jobs/the-judge-group-seasonal-tax-reviewer-signer?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-   "descriptionIsSnippet": false,
-   "firstSeenAt": "2026-12-16T05:58:44.921Z"
-  },
-  {
    "id": "rss:we-work-remotely-all-jobs:https://weworkremotely.com/remote-jobs/commercial-realty-mortgage-originator-no-experience-required",
    "title": "Mortgage Originator NO EXPERIENCE REQUIRED",
    "company": "Commercial Realty",
@@ -5694,19 +5694,19 @@
    "firstSeenAt": "2026-12-18T09:43:39.365Z"
   },
   {
-   "id": "rss:we-work-remotely-all-jobs:https://weworkremotely.com/remote-jobs/local-maryland-title-company-senior-title-processor-remote",
-   "title": "Senior Title Processor - Remote",
-   "company": "Local Maryland Title Company",
-   "link": "https://weworkremotely.com/remote-jobs/local-maryland-title-company-senior-title-processor-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+   "id": "rss:we-work-remotely-all-jobs:https://weworkremotely.com/remote-jobs/tambridge-financial-group-llc-tax-preparation",
+   "title": "Tax Preparation",
+   "company": "TAMBRIDGE FINANCIAL GROUP LLC",
+   "link": "https://weworkremotely.com/remote-jobs/tambridge-financial-group-llc-tax-preparation?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
    "source": "We Work Remotely",
    "sourceName": "RSS: We Work Remotely: All Jobs",
    "location": "USA Only",
    "remoteType": "Remote",
    "payRange": "",
    "datePosted": "2026-12-09",
-   "description": "Headquarters: Baltimore, Maryland\n\nJob Description\nJob Description Senior Title Processor (Remote – Maryland)\nAbout the Role A well-established, process-driven title and settlement company is seeking an experienced, detail-oriented Senior Title Processor to manage files from pre-settlement through post-closing disbursement. This is a fully remote position operating on a standard Monday–Friday schedule, ideal for a collaborative professional who thrives in a high-precision, results-focused environment.\n\nKey Responsibilities\n\n• End-to-End Processing: Manage files seamlessly from intake/pre-closing through settlement, balancing, and disbursement.\n\n• Title Examination & Clearance: Review search abstracts, issue title commitments, and proactively identify and cure title defects (liens, encumbrances, judgments, and legal descriptions).\n\n• Document Preparation: Accurately draft deeds, affidavits, Closing Disclosures (CD), and ALTA Settlement Statements in compliance with Maryland statutory and lender guidelines.\n\n• Collaboration & Escrow Balancing: Act as the primary liaison between lenders, attorneys, real estate agents, and clients. Balance closing figures, confirm incoming funds, and disburse escrow accounts post-closing.\n\nQualifications\n\n• Experience: Minimum 3+ years of full-lifecycle title processing and settlement experience (Maryland/national real estate closing practices and title requirements strongly preferred).\n\n• Technical Skills: Proficiency with modern title production software ( Qualia experience highly preferred); strong command of Microsoft Office and lender closing portals.\n\n• Core Competencies: Meticulous attention to detail, exceptional escrow balancing skills, strong problem-solving abilities, and clear verbal/written communication.\n\nWhat We Offer\n\n• Work Arrangement: 100% Remote\n\n• Schedule: Monday to Friday (Full-Time)\n\n• Benefits: Competitive compensation commensurate with experience, comprehensive Paid Time Off (PTO), and a stable, collaborative team culture.\n\nTo apply: https://weworkremotely.com/remote-jobs/local-maryland-title-company-senior-title-processor-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+   "description": "Headquarters: Milwaukee, Wisconsin\n\nJob Description\nJob Description Love numbers? Lets turn that into income. Become a tax preparer with Tambridge!\nNo experience? No problem. WE TRAIN YOU!\nWHAT YOU'LL BE DOING?\n- prepare and file individual and small business tax returns.\n- collect, review, and verify client documents. (w2, 1099, expenses, etc)\n- ensure accuracy and compliance with IRS regulations and guidelines.\n- communicate with clients about missing or needed information.\n- Maintain client confidentiality and professionalism at all times.\nWHAT WE'RE LOOKING FOR:\n- Strong attention to detail\n- Basic computer and customer service skills\n- Ability to work independently and meet deadlines\n- Willingness to learn\n- Tax experience is a plus,but not required\nWHY JOIN US:\n- Flexible schedule/ remote opportunity\n- Training + ongoing support\n- Room for growth and advancement\n\nTo apply: https://weworkremotely.com/remote-jobs/tambridge-financial-group-llc-tax-preparation?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
    "descriptionIsSnippet": false,
-   "firstSeenAt": "2026-12-19T12:20:02.743Z"
+   "firstSeenAt": "2026-12-20T05:10:40.727Z"
   },
   {
    "id": "rss:we-work-remotely-all-jobs:https://weworkremotely.com/remote-jobs/jetbrains-technical-program-manager-business-systems",
@@ -11347,51 +11347,6 @@
    "description": "Headquarters: Canada - Remote (ON, AB, BC, or NS Only)\n\nWe're transforming the grocery industry\n\nAt Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery, we see exciting complexity and endless opportunity to serve the varied needs of our community. We work to deliver an essential service that customers rely on to get their groceries and household goods, while also offering safe and flexible earnings opportunities to Instacart Personal Shoppers.\n\nInstacart has become a lifeline for millions of people, and we’re building the team to help push our shopping cart forward. If you’re ready to do the best work of your life, come join our table.\n\nInstacart is a Flex First team\n\nThere’s no one-size fits all approach to how we do our best work. Our employees have the flexibility to choose where they do their best work—whether it’s from home, an office, or your favorite coffee shop—while staying connected and building community through regular in-person events. Learn more about our flexible approach to where we work.\n\nOverview\n\nThe Advertiser Optimization team is the decision-making engine of Instacart's $1B+ ads business. We own the systems responsible for Bidding, Pacing, Budgeting, Targeting and advertiser-facing recommendations - converting stated advertiser goals into real-time auction actions. Our mission is to maximize realized Advertiser Value by deciding when to participate, how much to bid, and how fast to spend, all while carefully balancing User Experience and Platform Revenue.\n\nWe are looking for an Applied Research Scientist II with a strong quantitative background to join our team. In this role, you will apply your expertise in operational research, mathematics, statistics, economics, or a related field to help build and refine the algorithmic systems that power how Instacart's advertising marketplace operates. You'll work alongside a talented team of scientists and engineers, contributing to production systems that have real, measurable impact on a scaled ads platform. If you're excited by the intersection of rigorous quantitative thinking and large-scale engineering, this is the role for you.\n\nAbout the Job\n\n• Develop and evaluate models and algorithms for ads bidding, pacing, and budgeting, applying your training in operational research, mathematics, statistics, economics, or a related quantitative discipline to solve complex marketplace problems at scale.\n\n• Collaborate closely with senior scientists, engineers and product managers to translate well-defined marketplace questions into mathematical formulations, implement analyses and prototypes, design experiments, and interpret results using large-scale data.\n\n• Contribute to production systems through algorithm implementation, validation, and monitoring, progressively taking ownership of well-scoped projects from initial hypothesis through measurable impact.\n\n• Operate in a fast-paced, constantly evolving environment where the ads marketplace shifts quickly — you'll need to balance rigor with speed, and thrive when priorities change and new challenges emerge.\n\n• Communicate assumptions, findings, and limitations clearly to both technical and cross-functional partners, helping the team make better decisions through transparency and analytical clarity.\n\nAbout You\n\nMinimum Qualifications\n\n• PhD in operations research, mathematics, statistics, economics, or a related quantitative discipline, with a strong foundation in at least one of the following areas: optimization, probability, statistical modeling, econometrics, or control theory.\n\n• Proficiency in Python and SQL, with demonstrated ability to translate quantitative concepts into analyses, algorithm implementations, and experiments.\n\n• Strong analytical and communication skills, including the ability to explain assumptions, methodologies, results, and limitations to both technical and cross-functional audiences.\n\nPreferred Qualifications\n\n• 2+ years of software engineering experience, particularly in applying quantitative methods to production systems.\n\n• Familiarity with ads systems, auction theory, or related marketplace optimization problems.\n\n• Experience working with large-scale data pipelines and real-time decision systems.\n\n• Familiarity with machine learning techniques and applying machine learning in production systems.\n\n#LI-Remote\nInstacart provides highly market-competitive compensation and benefits in each location where our employees work. This role is remote and the base pay range for a successful candidate is dependent on their permanent work location. Please review our Flex First remote work policy here . Currently, we are only hiring in the following provinces: Ontario, Alberta, British Columbia, and Nova Scotia.\n\nOffers may vary based on many factors, such as candidate experience and skills required for the role. Additiona\n\n[Cut at 5000 characters. Open the job link for the full posting.]",
    "descriptionIsSnippet": false,
    "firstSeenAt": "2026-12-03T02:29:02.432Z"
-  },
-  {
-   "id": "rss:we-work-remotely-all-jobs:https://weworkremotely.com/remote-jobs/indus-travels-business-development-manager",
-   "title": "Business Development Manager",
-   "company": "Indus Travels",
-   "link": "https://weworkremotely.com/remote-jobs/indus-travels-business-development-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
-   "source": "We Work Remotely",
-   "sourceName": "RSS: We Work Remotely: All Jobs",
-   "location": "Anywhere in the World",
-   "remoteType": "Remote",
-   "payRange": "",
-   "datePosted": "2026-11-19",
-   "description": "Headquarters: Vancouver, Canada\n\nURL: https://www.indus.travel\n\nIndus Travels, an established Canadian tour operator specializing in international travel, is seeking an ambitious, results-oriented Business Development Manager to drive business growth through new partnerships and sales channels.\n\nThis role is ideal for a proactive professional who enjoys developing new business, building meaningful relationships, and turning opportunities into successful long-term partnerships.\n\nWorking closely with the Managing Director and Director of Sales, the Business Development Manager will focus on expanding Indus Travels' group travel business, particularly through affinity groups, Chambers of Commerce, professional associations, clubs, community leaders, travel agencies, and other distribution partners.\n\nA significant part of this role involves identifying and recruiting individuals and organizations with established networks or communities who can become successful group travel partners, even if they have no previous experience organizing tours.\n\nThe successful candidate will take ownership of the complete business development cycle, from identifying opportunities and initiating conversations to securing partnerships and developing sustainable business relationships.\n\nThis is a business development and revenue-generating role , offering considerable independence, direct access to senior management, and the opportunity to make a meaningful contribution to the company's continued growth.\n\nTo apply: https://weworkremotely.com/remote-jobs/indus-travels-business-development-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
-   "descriptionIsSnippet": false,
-   "firstSeenAt": "2026-12-19T19:08:17.748Z"
-  },
-  {
-   "id": "rss:we-work-remotely-all-jobs:https://weworkremotely.com/remote-jobs/proxify-ab-senior-fullstack-developer-react-js-node-js-6",
-   "title": "Senior Fullstack Developer (React.js / Node.js)",
-   "company": "Proxify AB",
-   "link": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-fullstack-developer-react-js-node-js-6?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "source": "We Work Remotely",
-   "sourceName": "RSS: We Work Remotely: All Jobs",
-   "location": "Anywhere in the World",
-   "remoteType": "Remote",
-   "payRange": "",
-   "datePosted": "2026-11-19",
-   "description": "Headquarters: Sweden\n\nURL: http://career.proxify.io\n\nThe Role:\n\nWe are looking for a Senior Fullstack Developer skilled in React.js and Node.js for one of our clients. You are a perfect candidate if you are growth-oriented, you love what you do, and you enjoy working on new ideas to develop exciting products.\n\nWhat we are looking for:\n\n•\n5+ years experience as a Fullstack Developer.\n\n•\nBackend experience with:\n\n•\nNode.js\n\n•\nMicroservices architecture\n\n•\nDatabase experience with:\n\n•\nSQL\n\n•\nMongoDB\n\n•\nIntermediate-advanced English\n\nNice-to-have:\n\n•\nLocated in CET timezone (+/- 3 hours).\n\n•\nDatabase Architecture knowledge.\n\nResponsibilities:\n\n•\nAbility to build libraries and frameworks of reusable efficient code.\n\n•\nCompetence in designing and implementing low-latency, stable and performing applications.\n\n•\nCapacity to effectively collaborate with other team members and stakeholders remotely.\n\n•\nAbility to implement data protection systems.\n\n•\nCompetence in data storage solutions.\n\nWhat we offer:\n\nGet paid, not played\n\nNo more unreliable clients. Enjoy on-time monthly payments with flexible withdrawal options.\n\nPredictable project hours\n\nEnjoy a harmonious work-life balance with consistent 8-hour working days with clients.\n\nFlex days, so you can recharge\n\nEnjoy up to 24 flex days off per year without losing pay, for full-time positions found through Proxify.\n\nCareer-accelerating positions at cutting-edge companies\n\nDiscover exclusive long-term remote positions at the world's most exciting companies.\n\nHand-picked opportunities just for you\n\nSkip the typical recruitment roadblocks and biases with personally matched positions.\n\nOne seamless process, multiple opportunities\n\nA one-time contracting process for endless opportunities, with no extra assessments.\n\nCompensation\n\nEnjoy the same pay, every month with positions landed through Proxify.\n\nTo apply: https://weworkremotely.com/remote-jobs/proxify-ab-senior-fullstack-developer-react-js-node-js-6?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "descriptionIsSnippet": false,
-   "firstSeenAt": "2026-12-10T09:44:04.257Z"
-  },
-  {
-   "id": "remotive:2091177",
-   "title": "Content Reviewer - United States",
-   "company": "TELUS Digital",
-   "link": "https://remotive.com/remote-jobs/all-others/content-reviewer-united-states-2091177",
-   "source": "Remotive",
-   "sourceName": "Remotive: all categories",
-   "location": "USA",
-   "remoteType": "Remote",
-   "payRange": "$14/hour",
-   "datePosted": "2026-11-19",
-   "description": "Every search represents someone seeking reliable information. They depend on search results being accurate, trustworthy, and relevant to their local context. But search engines only learn to return trustworthy information if human evaluators with deep research expertise and cultural knowledge verify and correct them. Your linguistic precision, fact-checking rigor, and understanding of how your culture communicates and values information is irreplaceable in building search systems that people can actually trust.\n\nIn this role, you will evaluate search queries, results, and AI-generated content for factual accuracy, authority, relevance, and user intent alignment. Your judgment determines whether search systems return trustworthy, contextually appropriate information.\n\n• Analyze multi-turn search queries and web results for factual accuracy, source authority, and user intent alignment\n\n• Conduct cross-referencing and fact-checking using regional sources, specialized databases, academic resources, and web directories\n\n• Assess localized content relevancy across diverse domains—news, sports, local culture, technical queries considering regional context and cultural nuance\n\n• Evaluate AI-generated content for factual grounding, hallucination risk, and contextual appropriateness\n\n• Provide structured assessments that train search ranking and content relevance models\n\nQualifications to succeed in this project:\n\n• Professional fluency in English\n\n• Residency in the United States for the last 3 consecutive years\n\n• Active use of Gmail and other forms of social media and experience in the use of web browsers to navigate and interact with a variety of content\n\n• Deep local cultural awareness and familiarity with regional news, current events, and contemporary culture\n\n• Strong fact-checking and critical thinking abilities\n\n• Access to a stable broadband internet, a reliable computer and a smartphone (Android 5.0, iOS 14 or higher)\n\n• Linguists, cross-cultural researchers, domain specialists, and detail-driven professionals with strong research methodology (preferred)\n\nWhy join the project:\n\n• Fully remote flexibility: Structure your contributions around research, consulting, teaching, or other professional commitments without rigid scheduling\n\n• Comprehensive research support: Access detailed evaluation guidelines, reference materials, databases, and resources for fact-checking across domains\n\n• Quality recognition: Performance assessments focused on consistency, fact-checking precision, and nuanced judgment\n\n• Intellectually demanding by design: If you are driven by fact-checking precision, source authority analysis, and the challenge of identifying what makes information truly trustworthy, this work is built for that mindset.\n\n• Responsive support: Direct access to evaluation support staff for clarification on ambiguous queries or technical guidance\n\nQualification path\n\nHow to get started:\n\n• Complete your contributor profile and application\n\n• Take a qualification assessment at your own pace within the time given\n\n• Verify your identity through our secure identity verification process\n\n• Acceptance form & Rater Academy: Complete an acceptance form and approximately 2.5 hours of Rater Academy training\n\n• Receive your project assignment and access credentials\n\nService Rates\n\nThe rate of pay is 0.2333 USD per task, with an estimated earning potential of 14 USD per hour.\n\nCompensation is based on tasks completed and project availability. Estimated earnings may vary depending on task volume and program requirements including, quality, and productivity, in accordance with the program's quality standards and guidelines.\n\nIndependent Contractor Relationship\n\nThis opportunity is offered on an independent contractor basis. Contributors have the flexibility to choose when and how much they work, subject to project availability and quality requirements. This opportunity is not and should not be construed as creating an employment relationship with TELUS Digital.",
-   "descriptionIsSnippet": false,
-   "firstSeenAt": "2026-12-09T21:11:43.067Z"
   }
  ]
 }
